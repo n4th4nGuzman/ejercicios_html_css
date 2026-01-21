@@ -1,0 +1,181 @@
+stateDiagram-v2
+  state "WIyWlLk6GJQsqaUBKTNV-0" as WIyWlLk6GJQsqaUBKTNV-0
+  state "WIyWlLk6GJQsqaUBKTNV-1" as WIyWlLk6GJQsqaUBKTNV-1
+  state "Crear Entidad Fiscalizable API" as k08ta1ASiD3MgKZ6CeKE-29
+  state "Validacion existe una con igual SMP y UF con Nro de solicitud" as k08ta1ASiD3MgKZ6CeKE-101
+  state "Validar tipo de entidad" as B_x1sAgK6t7fJryc0-Ye-2
+  state "Validacion Tipo Requerido" as B_x1sAgK6t7fJryc0-Ye-5
+  state "Validar valor de tipo de entidad" as B_x1sAgK6t7fJryc0-Ye-8
+  state "Validacion Tipo Requeridovalor invalido" as twy6lEygOdssg7HoXkUQ-0
+  state "Validar formato CUIT" as twy6lEygOdssg7HoXkUQ-4
+  state "Validar CUIT" as twy6lEygOdssg7HoXkUQ-7
+  state "Validar nro de habilitacion" as twy6lEygOdssg7HoXkUQ-9
+  state "Validacion CUIT invalido" as twy6lEygOdssg7HoXkUQ-12
+  state "Es tipo Obra" as twy6lEygOdssg7HoXkUQ-18
+  state "Validacion nro de habilitacion requerido" as twy6lEygOdssg7HoXkUQ-22
+  state "Validar operacion" as twy6lEygOdssg7HoXkUQ-24
+  state "Validar distribucion" as twy6lEygOdssg7HoXkUQ-30
+  state "Validar año" as twy6lEygOdssg7HoXkUQ-31
+  state "Validacion operacion requerida" as twy6lEygOdssg7HoXkUQ-34
+  state "Validacion distribucion requerida" as twy6lEygOdssg7HoXkUQ-36
+  state "Validacion año requerido" as twy6lEygOdssg7HoXkUQ-37
+  state "Es tipo Local" as twy6lEygOdssg7HoXkUQ-47
+  state "Validar Nro de solicitud" as twy6lEygOdssg7HoXkUQ-51
+  state "Validacion nro de solicitud requerido" as twy6lEygOdssg7HoXkUQ-52
+  state "Validar nombre de fantasia" as twy6lEygOdssg7HoXkUQ-55
+  state "Validacion nombre de fantasia requerido" as twy6lEygOdssg7HoXkUQ-63
+  state "Validar Razon social" as twy6lEygOdssg7HoXkUQ-70
+  state "Validacion razon socialrequerido" as twy6lEygOdssg7HoXkUQ-73
+  state "valores (guids) invalidos" as twy6lEygOdssg7HoXkUQ-76
+  state "Validacion valor invalido para cada registro" as twy6lEygOdssg7HoXkUQ-79
+  state "tiene email" as twy6lEygOdssg7HoXkUQ-84
+  state "formato valido?" as twy6lEygOdssg7HoXkUQ-89
+  state "Agrega validacion email invalido" as twy6lEygOdssg7HoXkUQ-90
+  state "Validaciones por cada autoridad" as twy6lEygOdssg7HoXkUQ-96
+  state "Validaciones por cada actividad" as twy6lEygOdssg7HoXkUQ-98
+  state "Validar formato CUIT" as twy6lEygOdssg7HoXkUQ-118
+  state "Validar CUIT" as twy6lEygOdssg7HoXkUQ-123
+  state "Agrega validacion CUIT invalido" as twy6lEygOdssg7HoXkUQ-124
+  state "Tiene nombre" as twy6lEygOdssg7HoXkUQ-127
+  state "Agrega validacion nombre requerido" as twy6lEygOdssg7HoXkUQ-130
+  state "Tiene Tipo" as twy6lEygOdssg7HoXkUQ-141
+  state "Agrega validacion Tipo requerido" as twy6lEygOdssg7HoXkUQ-144
+  state "Validar Existe Tipo" as twy6lEygOdssg7HoXkUQ-149
+  state "Agrega validacion Tipo invalido" as twy6lEygOdssg7HoXkUQ-150
+  state "Inicia busqueda de EFs para definir crear o actualizar" as twy6lEygOdssg7HoXkUQ-151
+  state "Busca EF con igual SMP y UF" as twy6lEygOdssg7HoXkUQ-152
+  state "Busca EF del mismo tipo" as twy6lEygOdssg7HoXkUQ-154
+  state "Hay alguna con mismo nro de solicitud" as twy6lEygOdssg7HoXkUQ-156
+  twy6lEygOdssg7HoXkUQ-160 --> [*]
+  state "Cambia la busqueda por Hay alguna con igual nro de referencia " as twy6lEygOdssg7HoXkUQ-164
+  state "Hay alguna connro de solicitud con igual nro de solicitud de referencia" as twy6lEygOdssg7HoXkUQ-166
+  state "Tiene nro de solicitud de referencia" as twy6lEygOdssg7HoXkUQ-167
+  state "Se define Crear EF" as twy6lEygOdssg7HoXkUQ-176
+  state "Es de tipo Obra" as twy6lEygOdssg7HoXkUQ-177
+  state "Se define Actualizar EF" as twy6lEygOdssg7HoXkUQ-179
+  state "EF a crear Es de tipo Local?" as twy6lEygOdssg7HoXkUQ-184
+  state "la encontrada Tiene unidad funcional en cero" as twy6lEygOdssg7HoXkUQ-187
+  state " Fue creada antes del 23/12/2023 " as twy6lEygOdssg7HoXkUQ-192
+  state " La encontrada Tiene misma unidad funcional " as twy6lEygOdssg7HoXkUQ-196
+  state "Crea y actualiza las autoridades Actualiza Nombre de fantasiaActualiza actividad economicaActualiza actividades de checklist" as twy6lEygOdssg7HoXkUQ-210
+  state "Actualiza EF" as twy6lEygOdssg7HoXkUQ-215
+  state "Define resultado" as twy6lEygOdssg7HoXkUQ-217
+  state "La EF tenia email configurado" as twy6lEygOdssg7HoXkUQ-220
+  state "La EF tiene envio de notificacion configurado" as twy6lEygOdssg7HoXkUQ-223
+  state "Envia email de notificacion" as twy6lEygOdssg7HoXkUQ-225
+  state "Envia resultado" as twy6lEygOdssg7HoXkUQ-233
+  state "Busca EFs con distinto Id" as twy6lEygOdssg7HoXkUQ-236
+  state "EFs con igual Manzana" as twy6lEygOdssg7HoXkUQ-237
+  state "EFs con igual Sección" as twy6lEygOdssg7HoXkUQ-240
+  state "EFs con igual Parcela" as twy6lEygOdssg7HoXkUQ-243
+  state "EFs que tengan Nro solicitud y que sea igual al de la entidad a crear" as twy6lEygOdssg7HoXkUQ-246
+  state "EFs que validen direccion" as twy6lEygOdssg7HoXkUQ-248
+  state "EFs que esten activas" as twy6lEygOdssg7HoXkUQ-250
+  state "EFs que sean de tipo local" as twy6lEygOdssg7HoXkUQ-252
+  state "Existe alguna" as twy6lEygOdssg7HoXkUQ-254
+  state "Crea EF" as twy6lEygOdssg7HoXkUQ-259
+  state "EFs que tengan UF igual a la UF de la EF a crear o que tengan UF igual a cero" as Gxv8OYdq5I6_yD0nEInX-0
+  state "Es de tipo Obra" as Gxv8OYdq5I6_yD0nEInX-4
+  state "Se remueven autoridades sin CUIT" as Gxv8OYdq5I6_yD0nEInX-10
+  state "El CUIT esta repetido" as Gxv8OYdq5I6_yD0nEInX-12
+  state "Agrega validacion CUITs repetidos" as Gxv8OYdq5I6_yD0nEInX-15
+  state "Tiene CUIT" as Gxv8OYdq5I6_yD0nEInX-17
+  state "Se agrega apellido "Juridica" a las autoridades que no tienen apellido" as Gxv8OYdq5I6_yD0nEInX-24
+  state "Se construye EF" as Gxv8OYdq5I6_yD0nEInX-26
+  k08ta1ASiD3MgKZ6CeKE-29 --> B_x1sAgK6t7fJryc0-Ye-2
+  B_x1sAgK6t7fJryc0-Ye-2 --> B_x1sAgK6t7fJryc0-Ye-5 : No tiene
+  B_x1sAgK6t7fJryc0-Ye-2 --> B_x1sAgK6t7fJryc0-Ye-8 : Tiene
+  B_x1sAgK6t7fJryc0-Ye-8 --> twy6lEygOdssg7HoXkUQ-0 : Invalido
+  B_x1sAgK6t7fJryc0-Ye-8 --> twy6lEygOdssg7HoXkUQ-4 : Valido
+  twy6lEygOdssg7HoXkUQ-4 --> twy6lEygOdssg7HoXkUQ-7 : valido
+  twy6lEygOdssg7HoXkUQ-4 --> twy6lEygOdssg7HoXkUQ-12 : invalido
+  twy6lEygOdssg7HoXkUQ-7 --> twy6lEygOdssg7HoXkUQ-12 : invalido
+  twy6lEygOdssg7HoXkUQ-7 --> twy6lEygOdssg7HoXkUQ-9 : valida
+  twy6lEygOdssg7HoXkUQ-9 --> twy6lEygOdssg7HoXkUQ-18 : no tiene
+  twy6lEygOdssg7HoXkUQ-9 --> twy6lEygOdssg7HoXkUQ-24 : tiene
+  twy6lEygOdssg7HoXkUQ-18 --> twy6lEygOdssg7HoXkUQ-22 : si
+  twy6lEygOdssg7HoXkUQ-18 --> twy6lEygOdssg7HoXkUQ-24 : no
+  twy6lEygOdssg7HoXkUQ-24 --> twy6lEygOdssg7HoXkUQ-30 : tiene
+  twy6lEygOdssg7HoXkUQ-24 --> twy6lEygOdssg7HoXkUQ-34 : no tiene
+  twy6lEygOdssg7HoXkUQ-30 --> twy6lEygOdssg7HoXkUQ-31 : tiene
+  twy6lEygOdssg7HoXkUQ-30 --> twy6lEygOdssg7HoXkUQ-36 : no tiene
+  twy6lEygOdssg7HoXkUQ-31 --> twy6lEygOdssg7HoXkUQ-37 : no tiene
+  twy6lEygOdssg7HoXkUQ-31 --> twy6lEygOdssg7HoXkUQ-47 : Tiene
+  twy6lEygOdssg7HoXkUQ-47 --> twy6lEygOdssg7HoXkUQ-51 : si
+  twy6lEygOdssg7HoXkUQ-47 --> twy6lEygOdssg7HoXkUQ-55 : no
+  twy6lEygOdssg7HoXkUQ-51 --> twy6lEygOdssg7HoXkUQ-52 : no tiene
+  twy6lEygOdssg7HoXkUQ-51 --> twy6lEygOdssg7HoXkUQ-55 : tiene
+  twy6lEygOdssg7HoXkUQ-55 --> twy6lEygOdssg7HoXkUQ-70 : tiene
+  twy6lEygOdssg7HoXkUQ-55 --> twy6lEygOdssg7HoXkUQ-63 : no tiene
+  twy6lEygOdssg7HoXkUQ-70 --> twy6lEygOdssg7HoXkUQ-98 : tiene
+  twy6lEygOdssg7HoXkUQ-70 --> twy6lEygOdssg7HoXkUQ-73 : no tiene
+  twy6lEygOdssg7HoXkUQ-76 --> twy6lEygOdssg7HoXkUQ-96 : guids validos
+  twy6lEygOdssg7HoXkUQ-76 --> twy6lEygOdssg7HoXkUQ-79 : agrega
+  twy6lEygOdssg7HoXkUQ-84 --> twy6lEygOdssg7HoXkUQ-89 : tiene
+  twy6lEygOdssg7HoXkUQ-84 --> Gxv8OYdq5I6_yD0nEInX-17 : no tiene
+  twy6lEygOdssg7HoXkUQ-89 --> twy6lEygOdssg7HoXkUQ-90 : no
+  twy6lEygOdssg7HoXkUQ-89 --> Gxv8OYdq5I6_yD0nEInX-17 : si
+  twy6lEygOdssg7HoXkUQ-96 --> twy6lEygOdssg7HoXkUQ-84
+  twy6lEygOdssg7HoXkUQ-98 --> twy6lEygOdssg7HoXkUQ-76
+  twy6lEygOdssg7HoXkUQ-118 --> twy6lEygOdssg7HoXkUQ-123 : valido
+  twy6lEygOdssg7HoXkUQ-118 --> twy6lEygOdssg7HoXkUQ-124 : invalido
+  twy6lEygOdssg7HoXkUQ-123 --> twy6lEygOdssg7HoXkUQ-124 : invalido
+  twy6lEygOdssg7HoXkUQ-123 --> Gxv8OYdq5I6_yD0nEInX-12 : valido
+  twy6lEygOdssg7HoXkUQ-127 --> twy6lEygOdssg7HoXkUQ-141 : si
+  twy6lEygOdssg7HoXkUQ-127 --> twy6lEygOdssg7HoXkUQ-130 : no
+  twy6lEygOdssg7HoXkUQ-141 --> twy6lEygOdssg7HoXkUQ-149 : si
+  twy6lEygOdssg7HoXkUQ-141 --> twy6lEygOdssg7HoXkUQ-144 : no
+  twy6lEygOdssg7HoXkUQ-149 --> twy6lEygOdssg7HoXkUQ-150 : no
+  twy6lEygOdssg7HoXkUQ-149 --> Gxv8OYdq5I6_yD0nEInX-10 : si
+  twy6lEygOdssg7HoXkUQ-151 --> twy6lEygOdssg7HoXkUQ-152
+  twy6lEygOdssg7HoXkUQ-152 --> twy6lEygOdssg7HoXkUQ-154
+  twy6lEygOdssg7HoXkUQ-154 --> twy6lEygOdssg7HoXkUQ-156
+  twy6lEygOdssg7HoXkUQ-156 --> twy6lEygOdssg7HoXkUQ-167 : no
+  twy6lEygOdssg7HoXkUQ-156 --> twy6lEygOdssg7HoXkUQ-160 : si
+  twy6lEygOdssg7HoXkUQ-160 --> twy6lEygOdssg7HoXkUQ-177
+  twy6lEygOdssg7HoXkUQ-164 --> twy6lEygOdssg7HoXkUQ-166
+  twy6lEygOdssg7HoXkUQ-166 --> twy6lEygOdssg7HoXkUQ-160 : si
+  twy6lEygOdssg7HoXkUQ-166 --> twy6lEygOdssg7HoXkUQ-176 : No
+  twy6lEygOdssg7HoXkUQ-167 --> twy6lEygOdssg7HoXkUQ-164 : si
+  twy6lEygOdssg7HoXkUQ-167 --> twy6lEygOdssg7HoXkUQ-176 : No
+  twy6lEygOdssg7HoXkUQ-176 --> twy6lEygOdssg7HoXkUQ-236
+  twy6lEygOdssg7HoXkUQ-177 --> twy6lEygOdssg7HoXkUQ-179 : si
+  twy6lEygOdssg7HoXkUQ-177 --> twy6lEygOdssg7HoXkUQ-184 : no
+  twy6lEygOdssg7HoXkUQ-179 --> twy6lEygOdssg7HoXkUQ-210
+  twy6lEygOdssg7HoXkUQ-184 --> twy6lEygOdssg7HoXkUQ-187 : si
+  twy6lEygOdssg7HoXkUQ-184 --> twy6lEygOdssg7HoXkUQ-176 : no
+  twy6lEygOdssg7HoXkUQ-187 --> twy6lEygOdssg7HoXkUQ-192 : si
+  twy6lEygOdssg7HoXkUQ-187 --> twy6lEygOdssg7HoXkUQ-196 : no
+  twy6lEygOdssg7HoXkUQ-192 --> twy6lEygOdssg7HoXkUQ-179 : si
+  twy6lEygOdssg7HoXkUQ-192 --> twy6lEygOdssg7HoXkUQ-176 : no
+  twy6lEygOdssg7HoXkUQ-196 --> twy6lEygOdssg7HoXkUQ-179 : si
+  twy6lEygOdssg7HoXkUQ-196 --> twy6lEygOdssg7HoXkUQ-176 : no
+  twy6lEygOdssg7HoXkUQ-210 --> twy6lEygOdssg7HoXkUQ-215
+  twy6lEygOdssg7HoXkUQ-215 --> twy6lEygOdssg7HoXkUQ-217
+  twy6lEygOdssg7HoXkUQ-217 --> twy6lEygOdssg7HoXkUQ-220
+  twy6lEygOdssg7HoXkUQ-220 --> twy6lEygOdssg7HoXkUQ-223 : si
+  twy6lEygOdssg7HoXkUQ-220 --> twy6lEygOdssg7HoXkUQ-233
+  twy6lEygOdssg7HoXkUQ-223 --> twy6lEygOdssg7HoXkUQ-225 : si
+  twy6lEygOdssg7HoXkUQ-223 --> twy6lEygOdssg7HoXkUQ-233
+  twy6lEygOdssg7HoXkUQ-236 --> twy6lEygOdssg7HoXkUQ-237 : agrega
+  twy6lEygOdssg7HoXkUQ-237 --> twy6lEygOdssg7HoXkUQ-240 : agrega
+  twy6lEygOdssg7HoXkUQ-240 --> twy6lEygOdssg7HoXkUQ-243 : agrega
+  twy6lEygOdssg7HoXkUQ-243 --> Gxv8OYdq5I6_yD0nEInX-0 : agrega
+  twy6lEygOdssg7HoXkUQ-246 --> twy6lEygOdssg7HoXkUQ-248 : agrega
+  twy6lEygOdssg7HoXkUQ-248 --> twy6lEygOdssg7HoXkUQ-250 : agrega
+  twy6lEygOdssg7HoXkUQ-250 --> twy6lEygOdssg7HoXkUQ-252 : agrega
+  twy6lEygOdssg7HoXkUQ-252 --> twy6lEygOdssg7HoXkUQ-254
+  twy6lEygOdssg7HoXkUQ-254 --> k08ta1ASiD3MgKZ6CeKE-101 : si
+  twy6lEygOdssg7HoXkUQ-254 --> twy6lEygOdssg7HoXkUQ-259 : no
+  twy6lEygOdssg7HoXkUQ-259 --> twy6lEygOdssg7HoXkUQ-217
+  Gxv8OYdq5I6_yD0nEInX-0 --> twy6lEygOdssg7HoXkUQ-246 : agrega
+  Gxv8OYdq5I6_yD0nEInX-4 --> Gxv8OYdq5I6_yD0nEInX-24 : si
+  Gxv8OYdq5I6_yD0nEInX-4 --> Gxv8OYdq5I6_yD0nEInX-26 : no
+  Gxv8OYdq5I6_yD0nEInX-10 --> Gxv8OYdq5I6_yD0nEInX-4
+  Gxv8OYdq5I6_yD0nEInX-12 --> Gxv8OYdq5I6_yD0nEInX-15
+  Gxv8OYdq5I6_yD0nEInX-12 --> twy6lEygOdssg7HoXkUQ-127
+  Gxv8OYdq5I6_yD0nEInX-17 --> twy6lEygOdssg7HoXkUQ-118 : si
+  Gxv8OYdq5I6_yD0nEInX-17 --> twy6lEygOdssg7HoXkUQ-127 : no
+  Gxv8OYdq5I6_yD0nEInX-24 --> Gxv8OYdq5I6_yD0nEInX-26
+  Gxv8OYdq5I6_yD0nEInX-26 --> twy6lEygOdssg7HoXkUQ-151
+

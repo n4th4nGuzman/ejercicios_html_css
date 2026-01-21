@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2026-01-12T12:17:22.826Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/17.4.2 Chrome/100.0.4896.60 Electron/18.0.1 Safari/537.36" etag="_LWk5F5A1a6KSEzu7lqC" version="17.4.2" type="device">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="981" dy="4104" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="k08ta1ASiD3MgKZ6CeKE-29" target="B_x1sAgK6t7fJryc0-Ye-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k08ta1ASiD3MgKZ6CeKE-29" value="Crear Entidad Fiscalizable API" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="207.5" y="-3450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="k08ta1ASiD3MgKZ6CeKE-101" value="Validacion existe una con igual SMP y UF con Nro de solicitud" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="309" y="1135" width="210" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="B_x1sAgK6t7fJryc0-Ye-2" target="B_x1sAgK6t7fJryc0-Ye-5" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="-3315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-7" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;No tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="B_x1sAgK6t7fJryc0-Ye-4" vertex="1" connectable="0">
+          <mxGeometry x="0.6989" y="-1" relative="1" as="geometry">
+            <mxPoint x="-28" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="B_x1sAgK6t7fJryc0-Ye-2" target="B_x1sAgK6t7fJryc0-Ye-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-12" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="B_x1sAgK6t7fJryc0-Ye-9" vertex="1" connectable="0">
+          <mxGeometry x="-0.2889" y="1" relative="1" as="geometry">
+            <mxPoint x="32" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-2" value="Validar tipo de entidad" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="192.5" y="-3360" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-5" value="Validacion Tipo Requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="420" y="-3335" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="B_x1sAgK6t7fJryc0-Ye-8" target="twy6lEygOdssg7HoXkUQ-0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-2" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Invalido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-1" vertex="1" connectable="0">
+          <mxGeometry x="-0.2645" y="2" relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="B_x1sAgK6t7fJryc0-Ye-8" target="twy6lEygOdssg7HoXkUQ-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="268" y="-3070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-5" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Valido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-3" vertex="1" connectable="0">
+          <mxGeometry x="-0.2076" y="1" relative="1" as="geometry">
+            <mxPoint x="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B_x1sAgK6t7fJryc0-Ye-8" value="Validar valor de tipo de entidad" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="192.5" y="-3220" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-0" value="Validacion Tipo Requerido&lt;br&gt;valor invalido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="420" y="-3195" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-4" target="twy6lEygOdssg7HoXkUQ-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-16" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;valido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-8" vertex="1" connectable="0">
+          <mxGeometry x="-0.1272" y="1" relative="1" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-4" target="twy6lEygOdssg7HoXkUQ-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="-3035.4444444444443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-15" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;invalido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-11" vertex="1" connectable="0">
+          <mxGeometry x="-0.225" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-4" value="Validar formato CUIT" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="192.5" y="-3080" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-7" target="twy6lEygOdssg7HoXkUQ-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-111" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;invalido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-13" vertex="1" connectable="0">
+          <mxGeometry x="-0.3062" y="1" relative="1" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-7" target="twy6lEygOdssg7HoXkUQ-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-113" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;valida&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-14" vertex="1" connectable="0">
+          <mxGeometry x="0.1293" y="1" relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-7" value="Validar CUIT" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="20" y="-3000" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-9" target="twy6lEygOdssg7HoXkUQ-18" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-20" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-19" vertex="1" connectable="0">
+          <mxGeometry x="-0.2439" y="1" relative="1" as="geometry">
+            <mxPoint x="5" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-9" target="twy6lEygOdssg7HoXkUQ-24" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-29" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-25" vertex="1" connectable="0">
+          <mxGeometry x="-0.6757" relative="1" as="geometry">
+            <mxPoint x="-24" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-9" value="Validar nro de habilitacion" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="192.5" y="-2900" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-12" value="Validacion CUIT invalido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="420" y="-3055" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-18" target="twy6lEygOdssg7HoXkUQ-22" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="579.9999999999998" y="-2855" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-27" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-21" vertex="1" connectable="0">
+          <mxGeometry x="-0.3187" y="2" relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-18" target="twy6lEygOdssg7HoXkUQ-24" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-28" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-26" vertex="1" connectable="0">
+          <mxGeometry x="-0.0937" y="-1" relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-18" value="Es tipo Obra" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="430" y="-2890" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-22" value="Validacion nro de habilitacion requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="-2875" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-24" target="twy6lEygOdssg7HoXkUQ-30" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-44" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-32" vertex="1" connectable="0">
+          <mxGeometry x="-0.275" y="1" relative="1" as="geometry">
+            <mxPoint x="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-24" target="twy6lEygOdssg7HoXkUQ-34" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-40" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-35" vertex="1" connectable="0">
+          <mxGeometry x="-0.2966" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-24" value="Validar operacion" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="203.75" y="-2750" width="127.5" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-30" target="twy6lEygOdssg7HoXkUQ-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-45" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-33" vertex="1" connectable="0">
+          <mxGeometry x="-0.2538" y="-1" relative="1" as="geometry">
+            <mxPoint x="24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-30" target="twy6lEygOdssg7HoXkUQ-36" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-41" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-38" vertex="1" connectable="0">
+          <mxGeometry x="-0.2863" y="3" relative="1" as="geometry">
+            <mxPoint x="6" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-30" value="Validar distribucion" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="203.75" y="-2640" width="127.5" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-31" target="twy6lEygOdssg7HoXkUQ-37" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-43" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-39" vertex="1" connectable="0">
+          <mxGeometry x="-0.2995" y="1" relative="1" as="geometry">
+            <mxPoint x="7" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-46" value="Tiene" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=11;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-31" target="twy6lEygOdssg7HoXkUQ-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="267.5" y="-2420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-31" value="Validar año" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="203.75" y="-2530" width="127.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-34" value="Validacion operacion requerida" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="400" y="-2735" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-36" value="Validacion distribucion requerida" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="395" y="-2625" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-37" value="Validacion año requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="394" y="-2520" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-47" target="twy6lEygOdssg7HoXkUQ-51" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="-2400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-57" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-48" vertex="1" connectable="0">
+          <mxGeometry x="-0.2667" y="2" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-47" target="twy6lEygOdssg7HoXkUQ-55" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="267.19047619047615" y="-2330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-59" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-49" vertex="1" connectable="0">
+          <mxGeometry x="-0.2083" relative="1" as="geometry">
+            <mxPoint x="-17" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-47" value="Es tipo Local" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="203.75" y="-2430" width="127.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-51" target="twy6lEygOdssg7HoXkUQ-52" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-58" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-53" vertex="1" connectable="0">
+          <mxGeometry x="-0.2567" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-51" target="twy6lEygOdssg7HoXkUQ-55" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-60" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-56" vertex="1" connectable="0">
+          <mxGeometry x="-0.5247" y="1" relative="1" as="geometry">
+            <mxPoint x="-7" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-51" value="Validar Nro de solicitud" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="380" y="-2435" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-52" value="Validacion nro de solicitud requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="585" y="-2420" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-55" target="twy6lEygOdssg7HoXkUQ-70" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="267.5" y="-2180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-67" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-64" vertex="1" connectable="0">
+          <mxGeometry x="-0.2636" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-55" value="Validar nombre de fantasia" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="202.5" y="-2310" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-55" target="twy6lEygOdssg7HoXkUQ-63" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="356.5" y="-2275" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-62" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-61" vertex="1" connectable="0">
+          <mxGeometry x="-0.2567" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-63" value="Validacion nombre de fantasia&lt;br&gt;&amp;nbsp;requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="431.5" y="-2295" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-70" target="twy6lEygOdssg7HoXkUQ-98" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="266" y="-2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-69" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-68" vertex="1" connectable="0">
+          <mxGeometry x="-0.2636" relative="1" as="geometry">
+            <mxPoint x="-27" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-70" value="Validar Razon social" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="202.5" y="-2170" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-70" target="twy6lEygOdssg7HoXkUQ-73" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="356.5" y="-2135" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-72" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-71" vertex="1" connectable="0">
+          <mxGeometry x="-0.2567" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-73" value="Validacion razon social&lt;br&gt;requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="431.5" y="-2155" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-76" target="twy6lEygOdssg7HoXkUQ-96" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="266" y="-1844" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-75" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;guids validos&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-74" vertex="1" connectable="0">
+          <mxGeometry x="-0.2636" relative="1" as="geometry">
+            <mxPoint x="1" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-76" value="valores (guids) invalidos" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="202.5" y="-1990" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-76" target="twy6lEygOdssg7HoXkUQ-79" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="357.75" y="-1939" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-78" value="&lt;font&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/span&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-77" vertex="1" connectable="0">
+          <mxGeometry x="-0.2567" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-79" value="Validacion valor invalido para cada registro" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="510" y="-1975" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-84" target="twy6lEygOdssg7HoXkUQ-89" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-81" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-80" vertex="1" connectable="0">
+          <mxGeometry x="-0.2439" y="1" relative="1" as="geometry">
+            <mxPoint x="5" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-84" target="Gxv8OYdq5I6_yD0nEInX-17" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="266.25" y="-1600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-83" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no tiene&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-82" vertex="1" connectable="0">
+          <mxGeometry x="-0.6757" relative="1" as="geometry">
+            <mxPoint x="-36" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-84" value="tiene email" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="191.25" y="-1800" width="150" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-89" target="twy6lEygOdssg7HoXkUQ-90" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="579.9999999999998" y="-1705" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-86" value="&lt;font style=&quot;font-size: 13px&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-85" vertex="1" connectable="0">
+          <mxGeometry x="-0.3187" y="2" relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=1;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-89" target="Gxv8OYdq5I6_yD0nEInX-17" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="303.75" y="-1585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-88" value="&lt;font style=&quot;font-size: 13px&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-87" vertex="1" connectable="0">
+          <mxGeometry x="-0.0937" y="-1" relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-89" value="formato valido?" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="424" y="-1802" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-90" value="Agrega validacion email invalido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="590" y="-1833" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-96" target="twy6lEygOdssg7HoXkUQ-84" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="-1850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-96" value="Validaciones por cada autoridad" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="181.25" y="-1880" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-98" target="twy6lEygOdssg7HoXkUQ-76" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-98" value="Validaciones por cada actividad" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="182.5" y="-2060" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-118" target="twy6lEygOdssg7HoXkUQ-123" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="194.99999999999977" y="-1400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-115" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;valido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-114" vertex="1" connectable="0">
+          <mxGeometry x="-0.1272" y="1" relative="1" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-118" target="twy6lEygOdssg7HoXkUQ-124" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="-1435.4444444444446" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-117" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;invalido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-116" vertex="1" connectable="0">
+          <mxGeometry x="-0.225" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-118" value="Validar formato CUIT" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="191.25" y="-1590" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-119" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-123" target="twy6lEygOdssg7HoXkUQ-124" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="-1370" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-120" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;invalido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-119" vertex="1" connectable="0">
+          <mxGeometry x="-0.3062" y="1" relative="1" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-121" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-123" target="Gxv8OYdq5I6_yD0nEInX-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="293" y="-1255" as="targetPoint" />
+            <mxPoint x="194.99999999999977" y="-1310" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-122" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;valido&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-121" vertex="1" connectable="0">
+          <mxGeometry x="0.1293" y="1" relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-123" value="Validar CUIT" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="70" y="-1500" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-124" value="Agrega validacion CUIT invalido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="424" y="-1580" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-125" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-127" target="twy6lEygOdssg7HoXkUQ-141" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="-1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-126" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-125" vertex="1" connectable="0">
+          <mxGeometry x="-0.6757" relative="1" as="geometry">
+            <mxPoint x="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-127" value="Tiene nombre" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="216.25" y="-1300" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-127" target="twy6lEygOdssg7HoXkUQ-130" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="604.9999999999998" y="-1215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-129" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-128" vertex="1" connectable="0">
+          <mxGeometry x="-0.3187" y="2" relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-130" value="Agrega validacion nombre requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="435" y="-1290" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-141" target="twy6lEygOdssg7HoXkUQ-149" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="-1110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-140" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-139" vertex="1" connectable="0">
+          <mxGeometry x="-0.6757" relative="1" as="geometry">
+            <mxPoint x="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-141" value="Tiene Tipo" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="216.25" y="-1210" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-141" target="twy6lEygOdssg7HoXkUQ-144" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="604.9999999999998" y="-1125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-143" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-142" vertex="1" connectable="0">
+          <mxGeometry x="-0.3187" y="2" relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-144" value="Agrega validacion Tipo requerido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="435" y="-1200" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-147" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-149" target="twy6lEygOdssg7HoXkUQ-150" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="525" y="-1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-148" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;br&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-147" vertex="1" connectable="0">
+          <mxGeometry x="-0.225" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p-Eo_MU-VgYZ-dv-kCdp-1" value="si" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=11;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-149" target="Gxv8OYdq5I6_yD0nEInX-10" edge="1">
+          <mxGeometry x="0.2153" relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="160" y="-1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-149" value="Validar Existe Tipo" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="217.5" y="-1120" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-150" value="Agrega validacion Tipo invalido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="435" y="-1110" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-153" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-151" target="twy6lEygOdssg7HoXkUQ-152" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-151" value="Inicia busqueda de EFs para definir crear o actualizar" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="305" y="-790" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-155" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-152" target="twy6lEygOdssg7HoXkUQ-154" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-152" value="Busca EF con igual SMP y UF" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="303.75" y="-720" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-157" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-154" target="twy6lEygOdssg7HoXkUQ-156" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-154" value="Busca EF del mismo tipo" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="305" y="-650" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-162" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-156" target="twy6lEygOdssg7HoXkUQ-167" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="-510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-163" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-162" vertex="1" connectable="0">
+          <mxGeometry x="-0.1898" y="1" relative="1" as="geometry">
+            <mxPoint x="13" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-156" value="Hay alguna con mismo &lt;br&gt;nro de solicitud" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="300" y="-590" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-158" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-156" target="twy6lEygOdssg7HoXkUQ-160" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="551" y="-600" as="targetPoint" />
+            <mxPoint x="394" y="-600" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-159" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;br&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-158" vertex="1" connectable="0">
+          <mxGeometry x="-0.225" y="1" relative="1" as="geometry">
+            <mxPoint x="4" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p-Eo_MU-VgYZ-dv-kCdp-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=11;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-160" target="twy6lEygOdssg7HoXkUQ-177" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-160" value="Trae la primera EF ordenando por activas y fecha de creacion descendiente" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="410" y="-265" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-172" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-164" target="twy6lEygOdssg7HoXkUQ-166" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-164" value="Cambia la busqueda por Hay alguna con igual nro de referencia&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="118.75" y="-380" width="162.5" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-173" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-166" target="twy6lEygOdssg7HoXkUQ-160" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-174" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-173" vertex="1" connectable="0">
+          <mxGeometry x="-0.2259" y="3" relative="1" as="geometry">
+            <mxPoint x="1" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-175" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.465;entryY=0.012;entryDx=0;entryDy=0;entryPerimeter=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-166" target="twy6lEygOdssg7HoXkUQ-176" edge="1">
+          <mxGeometry x="0.2656" relative="1" as="geometry">
+            <mxPoint x="200" y="-100" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="200" y="-140" />
+              <mxPoint x="90" y="-140" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-166" value="Hay alguna con&lt;br&gt;nro de solicitud con igual nro de solicitud de referencia" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="115" y="-270" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-171" value="si" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-167" target="twy6lEygOdssg7HoXkUQ-164" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-Eo_MU-VgYZ-dv-kCdp-2" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=11;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-167" target="twy6lEygOdssg7HoXkUQ-176" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="58" y="-460" />
+              <mxPoint x="58" y="-195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-167" value="Tiene nro de &lt;br&gt;solicitud de referencia" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="123.75" y="-510" width="152.5" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-211" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-176" target="twy6lEygOdssg7HoXkUQ-236" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-176" value="Se define Crear EF" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="20" y="20" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-180" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-177" target="twy6lEygOdssg7HoXkUQ-179" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-183" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-180" vertex="1" connectable="0">
+          <mxGeometry x="-0.2149" y="1" relative="1" as="geometry">
+            <mxPoint x="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-185" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-177" target="twy6lEygOdssg7HoXkUQ-184" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-186" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-185" vertex="1" connectable="0">
+          <mxGeometry x="-0.2272" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-177" value="Es de tipo Obra" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="-120" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-179" target="twy6lEygOdssg7HoXkUQ-210" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-179" value="Se define Actualizar EF" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="200" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-188" value="si" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-184" target="twy6lEygOdssg7HoXkUQ-187" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-189" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-184" target="twy6lEygOdssg7HoXkUQ-176" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-190" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-189" vertex="1" connectable="0">
+          <mxGeometry x="-0.2545" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-184" value="EF a crear Es de tipo Local?" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="250" y="-120" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-193" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-187" target="twy6lEygOdssg7HoXkUQ-192" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-194" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-193" vertex="1" connectable="0">
+          <mxGeometry x="-0.2444" relative="1" as="geometry">
+            <mxPoint x="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-187" target="twy6lEygOdssg7HoXkUQ-196" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="325" y="23" />
+              <mxPoint x="420" y="23" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-204" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-197" vertex="1" connectable="0">
+          <mxGeometry x="-0.2711" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-187" value="la encontrada Tiene unidad &lt;br&gt;funcional en cero" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="175" y="-20" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-199" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-192" target="twy6lEygOdssg7HoXkUQ-179" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="325" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-200" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-199" vertex="1" connectable="0">
+          <mxGeometry x="-0.2245" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;strokeColor=default;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-192" target="twy6lEygOdssg7HoXkUQ-176" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-207" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-202" vertex="1" connectable="0">
+          <mxGeometry x="-0.3485" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-192" value="&amp;nbsp;Fue creada antes &lt;br&gt;del 23/12/2023&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="250" y="110" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-196" target="twy6lEygOdssg7HoXkUQ-179" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-203" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-201" vertex="1" connectable="0">
+          <mxGeometry x="-0.1209" y="-4" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-205" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-196" target="twy6lEygOdssg7HoXkUQ-176" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="230" />
+              <mxPoint x="58" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-206" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-205" vertex="1" connectable="0">
+          <mxGeometry x="-0.4018" y="3" relative="1" as="geometry">
+            <mxPoint x="27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-196" value="&amp;nbsp;La encontrada Tiene misma &lt;br&gt;unidad funcional&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="460" y="-20" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-216" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-210" target="twy6lEygOdssg7HoXkUQ-215" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-210" value="&lt;ul&gt;&lt;li&gt;Crea y actualiza las autoridades&amp;nbsp;&lt;/li&gt;&lt;li&gt;Actualiza Nombre de fantasia&lt;/li&gt;&lt;li&gt;Actualiza actividad economica&lt;/li&gt;&lt;li&gt;Actualiza actividades de checklist&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;align=left;arcSize=8;verticalAlign=top;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="552.5" y="320" width="235" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-218" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-215" target="twy6lEygOdssg7HoXkUQ-217" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-215" value="Actualiza EF" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="585" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-221" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-217" target="twy6lEygOdssg7HoXkUQ-220" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-217" value="Define resultado" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="1245" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-222" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-220" target="twy6lEygOdssg7HoXkUQ-223" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="1330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-226" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-222" vertex="1" connectable="0">
+          <mxGeometry x="-0.2793" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-230" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-220" target="twy6lEygOdssg7HoXkUQ-233" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="584.9999999999998" y="1465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-220" value="La EF tenia email configurado" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="1350" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-224" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-223" target="twy6lEygOdssg7HoXkUQ-225" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="814.9999999999998" y="1475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-227" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-224" vertex="1" connectable="0">
+          <mxGeometry x="-0.2748" relative="1" as="geometry">
+            <mxPoint x="-7" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-231" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-223" target="twy6lEygOdssg7HoXkUQ-233" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="619.9999999999998" y="1465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-223" value="La EF tiene &lt;br&gt;envio de notificacion configurado" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="810" y="1350" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-225" value="Envia email de notificacion" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="1010" y="1540" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-233" value="Envia resultado" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="595" y="1540" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-238" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-236" target="twy6lEygOdssg7HoXkUQ-237" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-239" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-238" vertex="1" connectable="0">
+          <mxGeometry x="-0.3219" y="-2" relative="1" as="geometry">
+            <mxPoint y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-236" value="Busca EFs con distinto Id" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="300" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-241" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-237" target="twy6lEygOdssg7HoXkUQ-240" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-264" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-241" vertex="1" connectable="0">
+          <mxGeometry x="-0.2364" y="-3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-237" value="EFs con igual Manzana" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="390" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-244" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-240" target="twy6lEygOdssg7HoXkUQ-243" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-265" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-244" vertex="1" connectable="0">
+          <mxGeometry x="-0.2395" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-240" value="EFs con igual Sección" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="470" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-245" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-243" target="Gxv8OYdq5I6_yD0nEInX-0" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95.5" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-266" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-245" vertex="1" connectable="0">
+          <mxGeometry x="-0.2389" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-243" value="EFs con igual Parcela" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="560" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-249" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-246" target="twy6lEygOdssg7HoXkUQ-248" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-267" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-249" vertex="1" connectable="0">
+          <mxGeometry x="-0.2278" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-246" value="EFs que tengan Nro solicitud y que sea igual al de la entidad a crear" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="750" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-251" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-248" target="twy6lEygOdssg7HoXkUQ-250" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-268" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-251" vertex="1" connectable="0">
+          <mxGeometry x="-0.2044" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-248" value="EFs que validen direccion" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="860" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-253" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-250" target="twy6lEygOdssg7HoXkUQ-252" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-269" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-253" vertex="1" connectable="0">
+          <mxGeometry x="-0.2611" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-250" value="EFs que esten activas" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="950" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-256" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-252" target="twy6lEygOdssg7HoXkUQ-254" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-252" value="EFs que sean de tipo local" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="1030" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-257" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-254" target="k08ta1ASiD3MgKZ6CeKE-101" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-260" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-257" vertex="1" connectable="0">
+          <mxGeometry x="-0.2567" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-258" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-254" target="twy6lEygOdssg7HoXkUQ-259" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="179.37500000000023" y="1235" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-262" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="twy6lEygOdssg7HoXkUQ-258" vertex="1" connectable="0">
+          <mxGeometry x="-0.2444" y="2" relative="1" as="geometry">
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-254" value="Existe alguna" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="115" y="1125" width="128.75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-263" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=0;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="twy6lEygOdssg7HoXkUQ-259" target="twy6lEygOdssg7HoXkUQ-217" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="1260" />
+              <mxPoint x="410" y="1260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="twy6lEygOdssg7HoXkUQ-259" value="Crea EF" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="104.38" y="1245" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-0" target="twy6lEygOdssg7HoXkUQ-246" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-3" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;agrega&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="Gxv8OYdq5I6_yD0nEInX-1" vertex="1" connectable="0">
+          <mxGeometry x="-0.25" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-0" value="EFs que tengan UF igual a la UF de la EF a crear o que tengan UF igual a cero" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="15" y="640" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-4" target="Gxv8OYdq5I6_yD0nEInX-24" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="-1190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-8" value="&lt;font style=&quot;font-size: 13px;&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=SUSE+Mono&quot; face=&quot;SUSE Mono&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=Architects Daughter;" parent="Gxv8OYdq5I6_yD0nEInX-5" vertex="1" connectable="0">
+          <mxGeometry x="-0.2054" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-4" target="Gxv8OYdq5I6_yD0nEInX-26" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1152.5" y="-1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-9" value="&lt;font style=&quot;font-size: 13px;&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=SUSE+Mono&quot; face=&quot;SUSE Mono&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=Architects Daughter;" parent="Gxv8OYdq5I6_yD0nEInX-7" vertex="1" connectable="0">
+          <mxGeometry x="-0.319" y="-2" relative="1" as="geometry">
+            <mxPoint x="6" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-4" value="Es de tipo Obra" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="254.38" y="-1000" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-10" target="Gxv8OYdq5I6_yD0nEInX-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="165" y="-970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-10" value="Se remueven autoridades sin CUIT" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fillColor=#d5e8d4;strokeColor=#82b366;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="32.5" y="-1050" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-12" target="Gxv8OYdq5I6_yD0nEInX-15" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="-1370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-12" target="twy6lEygOdssg7HoXkUQ-127" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="292.5" y="-1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-12" value="El CUIT esta repetido" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="217.5" y="-1400" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-15" value="Agrega validacion CUITs repetidos" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="500" y="-1390" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-17" target="twy6lEygOdssg7HoXkUQ-118" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-21" value="&lt;font style=&quot;font-size: 13px;&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=SUSE+Mono&quot; face=&quot;SUSE Mono&quot;&gt;si&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=Architects Daughter;" parent="Gxv8OYdq5I6_yD0nEInX-19" vertex="1" connectable="0">
+          <mxGeometry x="-0.2809" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-17" target="twy6lEygOdssg7HoXkUQ-127" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="-1660" />
+              <mxPoint x="20" y="-1270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-22" value="&lt;font style=&quot;font-size: 13px;&quot; data-font-src=&quot;https://fonts.googleapis.com/css?family=SUSE+Mono&quot; face=&quot;SUSE Mono&quot;&gt;no&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=20;fontFamily=Architects Daughter;" parent="Gxv8OYdq5I6_yD0nEInX-20" vertex="1" connectable="0">
+          <mxGeometry x="0.6248" y="-2" relative="1" as="geometry">
+            <mxPoint x="-4" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-17" value="Tiene CUIT" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=SUSE Mono;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="192.5" y="-1690" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-24" target="Gxv8OYdq5I6_yD0nEInX-26" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-24" value="Se agrega apellido &quot;Juridica&quot; a las autoridades que no tienen apellido" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;fillColor=#d5e8d4;strokeColor=#82b366;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="530" y="-910" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;hachureGap=4;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Gxv8OYdq5I6_yD0nEInX-26" target="twy6lEygOdssg7HoXkUQ-151" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Gxv8OYdq5I6_yD0nEInX-26" value="Se construye EF" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fontFamily=SUSE Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DSUSE%2BMono;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="254.38" y="-880" width="150" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
